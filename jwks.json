@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "thalamus-test-key-1",
+      "use": "sig",
+      "alg": "RS384",
+      "n": "sx7mEO-ZNROMpnzjlSFEvI7JagmvqMGFeK4uCVM-DKj3mGcUuZKSv2Zjobx3-McgIrv5fWfSe6OMaat1ebWRG59KxFVUxSugtSES0eZ8bSjyBsUqljihjLn0Wr7IdQ1JprfeEdKgW048M3hJuPpfWErMNt2Mj4qoKcDHZs57V5Kgu-neAa9uslDiBxfgTdATlj1hGaNUhVmCU97ntuMWswmlDKaBE88Q0Ft_14uSOglgL41X0IlW1DBkUV0Zci9eVpxV_kNRra0nrBXXcvQ2TUMx0Y8uGgvSzZYNrHaHKPGl-Sf5Bh_5q6i0IeAvS-F3uLEiV3OOuvI0aU_jiHIivQ",
+      "e": "AQAB"
+    }
+  ]
+}
